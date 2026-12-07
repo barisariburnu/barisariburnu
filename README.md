@@ -1,44 +1,44 @@
-<img src="./assets/profile-cover.jpg" alt="Lacivert bir topoğrafya haritası üzerinde turuncu rota çizgisi" width="100%" />
+<img src="./assets/profile-cover.jpg" alt="An orange route across a navy topographic map" width="100%" />
 
-# Merhaba, ben Barış Arıburnu
+# Hi, I’m Barış Arıburnu
 
-Coğrafi bilgi sistemleri, veri entegrasyonu ve tam yığın web uygulamaları geliştiriyorum. Burada harita yayınlama araçlarımı, veri aktarımı çalışmalarımı ve web projelerimi bulabilirsiniz.
+I build geospatial tools, data integration workflows, and full-stack web applications. Below are some of my projects in map publishing, data transfer, and web development.
 
-## Öne çıkan projeler
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Coğrafi veri ve altyapı</h3>
+      <h3>Geospatial data and infrastructure</h3>
       <p>
         <strong><a href="https://github.com/barisariburnu/maprelay">MapRelay</a></strong><br>
-        OpenStreetMap verilerini GeoServer için Shapefile ve SLD yayın paketlerine dönüştürür.
+        Packages OpenStreetMap data as Shapefiles with SLD styles for publishing to GeoServer.
       </p>
       <p>
         <strong><a href="https://github.com/barisariburnu/geobridge-uploader">GeoBridge Uploader</a></strong><br>
-        Coğrafi dosyaları bir web arayüzünden SSH ve SFTP ile GeoServer’a aktarır.
+        A web uploader that transfers geospatial files to GeoServer via SFTP over SSH.
       </p>
       <p>
         <strong><a href="https://github.com/barisariburnu/geoserver-docker">GeoServer Docker</a></strong><br>
-        GeoServer, PostGIS, GeoWebCache ve Nginx’i bir Docker Compose kurulumunda birleştirir.
+        Runs GeoServer, PostGIS, GeoWebCache, and Nginx together with Docker Compose.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Web uygulamaları</h3>
+      <h3>Web applications</h3>
       <p>
         <strong><a href="https://github.com/barisariburnu/lms-stack">LMS Stack</a></strong><br>
-        Kurs yayımlama, öğrenci ilerlemesini izleme ve Stripe ile kurs satışı.
+        Publish courses, track student progress, and sell courses with Stripe.
       </p>
       <p>
         <strong><a href="https://github.com/barisariburnu/shop-stack">Shop.Stack</a></strong><br>
-        Müşteri mağazası, satıcı paneli ve yönetim paneli içeren e-ticaret başlangıç projesi.
+        An e-commerce starter with a storefront, vendor dashboard, and admin console.
       </p>
       <p>
         <strong><a href="https://github.com/barisariburnu/mermaid-topology-studio">Mermaid Topology Studio</a></strong><br>
-        Mermaid diyagramlarını tarayıcıda çizer, notlandırır ve dışa aktarır.
+        Create, annotate, and export Mermaid diagrams in the browser.
       </p>
     </td>
   </tr>
 </table>
 
-[GitHub’daki tüm depoları inceleyin →](https://github.com/barisariburnu?tab=repositories)
+[Browse all GitHub repositories →](https://github.com/barisariburnu?tab=repositories)
